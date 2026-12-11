@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: subscription-manager
+  datasource:
+    url: jdbc:postgresql://localhost:5433/subscriptions
+    username: postgres
+    password: admin
+  jpa:
+    hibernate:
+      ddl-auto: validate
+  liquibase:
+    change-log: classpath:db/changelog/db.changelog-master.yaml
