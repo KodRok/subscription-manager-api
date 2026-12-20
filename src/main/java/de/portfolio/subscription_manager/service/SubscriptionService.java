@@ -1,6 +1,6 @@
 package de.portfolio.subscription_manager.service;
 
-import de.portfolio.subscription_manager.entity.Subscription;
+import de.portfolio.subscription_manager.model.entity.Subscription;
 import org.springframework.stereotype.Service;
 
 import java.math.BigDecimal;

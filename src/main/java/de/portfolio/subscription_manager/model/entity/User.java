@@ -1,4 +1,4 @@
-package de.portfolio.subscription_manager.entity;
+package de.portfolio.subscription_manager.model.entity;
 
 import jakarta.persistence.*;
 import lombok.*;

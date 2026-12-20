@@ -84,11 +84,11 @@ components:
   schemas:
     BillingCycle:
       type: string
-      enum: [MONTHLY, YEARLY]
+      enum: [ MONTHLY, YEARLY ]
 
     SubscriptionStatus:
       type: string
-      enum: [ACTIVE, EXPIRING_SOON, CANCELLED]
+      enum: [ ACTIVE, EXPIRING_SOON, CANCELLED ]
 
     SubscriptionRequest:
       type: object
