@@ -4,6 +4,7 @@ import de.portfolio.subscription_manager.enums.BillingCycle;
 import de.portfolio.subscription_manager.enums.SubscriptionStatus;
 import jakarta.persistence.*;
 import lombok.*;
+
 import java.math.BigDecimal;
 import java.time.LocalDate;
 import java.time.OffsetDateTime;
@@ -11,12 +12,10 @@ import java.time.OffsetDateTime;
 @Entity
 @Table(name = "subscriptions")
 @Getter
-@Setter
-@NoArgsConstructor
 @AllArgsConstructor
 @Builder
+@NoArgsConstructor
 public class Subscription {
-
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
@@ -48,5 +47,15 @@ public class Subscription {
 
     @Column(name = "created_at", insertable = false, updatable = false)
     private OffsetDateTime createdAt;
+
+    @Override
+    public String toString() {
+        return getClass().getSimpleName() + "(" +
+                "providerName = " + providerName + ", " +
+                "price = " + price + ", " +
+                "billingCycle = " + billingCycle + ", " +
+                "noticePeriodDays = " + noticePeriodDays + ", " +
+                "nextBillingDate = " + nextBillingDate + ")";
+    }
 }
 
